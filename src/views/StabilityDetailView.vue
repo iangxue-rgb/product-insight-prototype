@@ -400,7 +400,7 @@ const memoryChartValues = computed(() => {
   const base = memoryView.value === 'foreground' ? 56.1 : 42.7
   const variation = [0.02, 0.01, -0.01, 0.03, 0, -0.02, 0.01, 0.04, 0.02, -0.01, 0.03, 0.05,
     0.02, 0, -0.02, 0.01, 0.04, 0.02, 0.01, -0.01, 0.03, 0.04, 0.02, 0.01]
-  return variation.map((value, index) => Number((base + value + (selectedMemoryPercentile.value === 'P99' ? 0.6 : 0)).toFixed(2)))
+  return variation.map((value) => Number((base + value + (selectedMemoryPercentile.value === 'P99' ? 0.6 : 0)).toFixed(2)))
 })
 const startupChartValues = computed(() => {
   const baselines: Record<string, number[]> = {

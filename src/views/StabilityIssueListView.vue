@@ -133,8 +133,6 @@ function createAnrCriteriaValues(): Record<string, string> {
 }
 const anrCriteriaDraft = ref<Record<string, string>>(createAnrCriteriaValues())
 const anrCriteriaApplied = ref<Record<string, string>>({})
-const drawerVisible = ref(false)
-const selectedIssue = ref<StabilityIssue | null>(null)
 const owners = ['陈宇', '周洋', '林溪', '赵可']
 const selectedIssueIds = ref<string[]>([])
 const expandedIssueId = ref('')
