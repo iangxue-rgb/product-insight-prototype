@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+
+  --brand-primary: #5b5ce2;
+  --brand-primary-hover: #4e4fcf;
+  --surface-page: #f4f6fa;
+  --surface-panel: rgb(255 255 255 / 88%);
+  --surface-raised: #fff;
+  --surface-soft: #f8f9fc;
+  --text-primary: #17181c;
+  --text-secondary: #626775;
+  --text-tertiary: #9297a5;
+  --border-subtle: rgb(23 24 28 / 8%);
+  --border-strong: rgb(23 24 28 / 14%);
+  --radius-sm: 7px;
+  --radius-md: 11px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --shadow-panel: 0 1px 2px rgb(18 20 28 / 3%), 0 12px 36px rgb(18 20 28 / 6%);
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 160ms;
+  --duration-base: 220ms;
+  --el-color-primary: var(--brand-primary);
+  --el-color-primary-light-3: #7c7de8;
+  --el-color-primary-light-5: #9d9dec;
+  --el-color-primary-light-7: #c5c5f4;
+  --el-color-primary-light-9: #eef;
+  --el-color-primary-dark-2: #494ab8;
+  --el-border-radius-base: var(--radius-sm);
+  --el-border-radius-small: 5px;
+  --el-bg-color-page: var(--surface-page);
+  --el-text-color-primary: var(--text-primary);
+  --el-text-color-regular: var(--text-secondary);
+  --el-border-color: var(--border-subtle);
+  --el-border-color-light: var(--border-subtle);
+  --el-fill-color-light: var(--surface-soft);
+  --el-font-size-base: 14px;
+}
+
+html.dark {
+  color-scheme: dark;
+
+  --surface-page: #0c0d10;
+  --surface-panel: rgb(24 25 30 / 88%);
+  --surface-raised: #18191e;
+  --surface-soft: #202126;
+  --text-primary: #f4f5f7;
+  --text-secondary: #b2b5bf;
+  --text-tertiary: #7d818e;
+  --border-subtle: rgb(255 255 255 / 8%);
+  --border-strong: rgb(255 255 255 / 14%);
+  --shadow-panel: 0 18px 48px rgb(0 0 0 / 28%);
+}
