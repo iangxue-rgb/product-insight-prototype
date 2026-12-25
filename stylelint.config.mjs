@@ -1,0 +1,8 @@
+export default {
+  extends: ['stylelint-config-standard-scss', 'stylelint-config-recommended-vue/scss'],
+  rules: {
+    'selector-class-pattern': null,
+    'custom-property-pattern': null,
+    'color-function-notation': 'modern',
+  },
+}
